@@ -1,0 +1,48 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Local storage & model caches
+storage/*
+!storage/.gitkeep
+!storage/uploads/
+storage/uploads/*
+!storage/uploads/.gitkeep
+!storage/generated/
+storage/generated/*
+!storage/generated/.gitkeep
+backend/storage/
+.cache/
+*.gguf
+*.bin
+
+# Database backups (keep folder tracked, keep dumps out of Git history)
+backups/*
+!backups/.gitkeep
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
